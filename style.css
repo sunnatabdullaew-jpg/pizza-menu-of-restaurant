@@ -200,13 +200,14 @@ a{
 
 .button__div:hover {
   z-index: 1;
-  border: 1px solid #FF5E2A;
+  border: none;
 }
 
 .header__btns:hover{
   z-index: 4;
   opacity: 0.5;
-  background: linear-gradient(261.69deg, #FF5924 12.12%, #FFA229 86.72%);
+  background-color: #fc5c00;
+  transition: cubic-bezier(0.165, 0.84, 0.44, 1);
 }
 
 
